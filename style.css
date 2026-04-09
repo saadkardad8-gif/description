@@ -1,0 +1,37 @@
+/* style.css */
+
+h1 {
+  color: #ff6600;
+  font-size: 24px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  
+  /* TRANSITION - hadi hiya l magic */
+  transition: all 0.5s ease-in-out;
+}
+
+/* Hover effect */
+h1:hover {
+  color: #00ffcc;
+  font-size: 28px;
+  background-color: #1a1a2e;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffcc;
+  letter-spacing: 3px;
+}
+h1 {
+    font-family: sans-serif;
+    opacity: 0; /* كيبدا مخفي */
+    transform: translateY(30px); /* كيبدا هابط لتحت */
+    animation: fadeInUp 1.5s ease-out forwards; /* كيبدا الحركة */
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
